@@ -1,0 +1,3 @@
+factor,group_a,group_b,n_a,n_b,rate_a,rate_b,difference_pp,ci_low_pp,ci_high_pp,chi_square,p_value,min_expected,decision
+prompt_complexity,complex,simple,1000,1000,0.441,0.228,21.3,17.271091393441644,25.328908606558354,101.90254469986152,5.832155301381835e-24,334.5,Reject H0
+reference_used,no,yes,1000,1000,0.392,0.277,11.5,7.395182523911689,15.604817476088309,29.704449153732035,5.0319199775673064e-08,334.5,Reject H0

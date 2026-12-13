@@ -1,0 +1,16 @@
+name,meaning,type,unit,allowed_range,missing_value_code
+job_id,Unique synthetic request,string,ID,J0001–J2000,none allowed
+job_date,Request date,date,day,2026-10-01 to 2026-11-30,none allowed
+client_type,Business customer type,category,none,agency; in_house_marketing,none allowed
+campaign_type,Creative use case,category,none,product_ad; social_ad; brand_story; unknown,raw blank → unknown; clean unknown
+prompt_complexity,"Number/type of creative constraints, scenario class",category,none,simple; complex,none allowed
+reference_used,Reference image supplied,category,none,yes; no,none allowed
+model,Fixed generation model,category,none,Seedance 2.5,none allowed
+duration_seconds,Requested clip length,integer,seconds,5,none allowed
+resolution,Requested output resolution,category,pixels high,720p,none allowed
+credits_per_take,Charge per completed take,integer,credits,35,none allowed
+attempts,"Completed takes, capped at five",integer,takes,1–5,none allowed
+first_pass_rework,Target: initial take rejected,integer,binary,0=no; 1=yes,none allowed
+accepted_within_cap,A take accepted by fifth attempt,integer,binary,0=no; 1=yes,none allowed
+total_credits,All completed takes charged,integer,credits,35–175,none allowed
+extra_credits,Credits after first take,integer,credits,0–140,none allowed
